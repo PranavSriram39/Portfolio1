@@ -104,11 +104,22 @@ export const projects = [
      // image: "/HealthConnect.jpg",
      technologies: ["ReactJS,",],
      points: [
-       "Built a full-stack MERN healthcare platform with role-based access for Patients and Doctors — implementing JWT authentication, bcrypt password hashing, and a custom requireAuth middleware to protect all sensitive routes.",
-       "Engineered an end-to-end appointment system with full CRUD — patients filter doctors by specialty and book slots, doctors accept/reject requests, and status transitions (Pending → Accepted/Rejected) are persisted in MongoDB with timestamps.",
-       "Integrated 4 external APIs — NewsAPI for real-time health news, Nutritionix for NLP-based food nutrition lookup, and TomTom Nearby Search for geo-based discovery of hospitals, pharmacies, blood banks & emergency services within a 50km radius.",
-       "Architected the full backend in Express.js using a modular MVC structure (controllers, routes, Mongoose models) with field-level validation for email format, password strength, and uniqueness enforced at the model layer."
-     ],
+       "Developed a healthcare platform using the MERN stack, integrating doctor appointment booking,symptom analysis, and nutrition tracking into a unified application.",
+       "Designed a symptom checker that analyzes user inputs to recommend possible medical conditions, specialist consultations, and next-step actions using a rule-based decision engine.",
+       "Implemented secure user authentication, doctor dashboards, appointment management, responsive Reactinterfaces, and location-based emergency services to help users quickly locate nearby hospitals, bloodbanks, and pharmacies, delivering an intuitive and accessible healthcare experience for both patients and doctors.",
+      ],
+     link:"https://github.com/PranavSriram39/HealthConnect"
+   },
+    {
+     title: "DignoAI",
+     description: "",
+     // image: "/HealthConnect.jpg",
+     technologies: ["ReactJS,",],
+     points: [
+       "Developed a healthcare platform using the MERN stack, integrating doctor appointment booking,symptom analysis, and nutrition tracking into a unified application.",
+       "Designed a symptom checker that analyzes user inputs to recommend possible medical conditions, specialist consultations, and next-step actions using a rule-based decision engine.",
+       "Implemented secure user authentication, doctor dashboards, appointment management, responsive Reactinterfaces, and location-based emergency services to help users quickly locate nearby hospitals, bloodbanks, and pharmacies, delivering an intuitive and accessible healthcare experience for both patients and doctors.",
+      ],
      link:"https://github.com/PranavSriram39/HealthConnect"
    }
 ];

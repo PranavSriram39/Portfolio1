@@ -100,8 +100,8 @@ export const projects = [
    },
     {
      title: "HealthConnect",
-     description: "",
-     // image: "/HealthConnect.jpg",
+     description: "HealthConnect is a full-stack healthcare platform designed to streamline patient management and clinical decision support through AI-powered assistance. Built with FastAPI and Streamlit, it provides secure authentication, intuitive dashboards, appointment and patient management, and intelligent medical recommendations. The platform combines scalable backend services with an interactive user interface to deliver a seamless healthcare experience for both patients and healthcare providers.",
+     image: "/HealthConnect.png",
      technologies: ["ReactJS,",],
      points: [
        "Developed a healthcare platform using the MERN stack, integrating doctor appointment booking,symptom analysis, and nutrition tracking into a unified application.",
@@ -111,16 +111,17 @@ export const projects = [
      link:"https://github.com/PranavSriram39/HealthConnect"
    },
     {
-     title: "DignoAI",
-     description: "",
-     // image: "/HealthConnect.jpg",
+     title: "DiagnoAI",
+     description: "A knowledge graph-driven clinical decision support system that leverages semantic retrieval, large language models (LLMs), and Bayesian reasoning to generate explainable differential diagnoses from patient symptoms. The system converts natural language symptom descriptions into structured clinical evidence, dynamically asks follow-up questions to reduce diagnostic uncertainty, and ranks potential conditions with supporting and missing evidence, providing transparent AI-assisted diagnostic recommendations for healthcare professionals.",
+     image: "/DiagnoAI.png",
      technologies: ["ReactJS,",],
      points: [
-       "Developed a healthcare platform using the MERN stack, integrating doctor appointment booking,symptom analysis, and nutrition tracking into a unified application.",
-       "Designed a symptom checker that analyzes user inputs to recommend possible medical conditions, specialist consultations, and next-step actions using a rule-based decision engine.",
-       "Implemented secure user authentication, doctor dashboards, appointment management, responsive Reactinterfaces, and location-based emergency services to help users quickly locate nearby hospitals, bloodbanks, and pharmacies, delivering an intuitive and accessible healthcare experience for both patients and doctors.",
+       "Designed an AI-powered clinical decision support platform leveraging Knowledge Graphs, RAG, and LLMs to generate explainable differential diagnoses from patient symptoms.",
+       "Built a graph-based medical reasoning engine that models disease–symptom–test relationships and ranks probable conditions through evidence-driven inference.",
+       "Implemented an agentic AI workflow using LangGraph and LangChain for symptom collection, knowledge retrieval, diagnostic reasoning, and confidence-based response generation.",
+       "Developed a scalable Streamlit + FastAPI application integrating Knowledge Graphs, RAG, and LLMs to deliver real-time explainable differential diagnosis through an intuitive user interface."
       ],
-     link:"https://github.com/PranavSriram39/HealthConnect"
+     link:"https://github.com/PranavSriram39/Differential-Diagnosis"
    }
 ];
 

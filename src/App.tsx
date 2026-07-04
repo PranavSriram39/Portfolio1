@@ -79,8 +79,7 @@ function App() {
               Hello, I'm Sriram Pranav
             </h1>
             <p className="text-xl text-zinc-400 max-w-2xl mb-8">
-            Computer Science and Engineering student who enjoys solving problems and building useful web applications. I have a strong understanding of Java, Data Structures, and Algorithms, along with hands-on experience in competitive programming and MERN stack development,
-            competitive programming, and building efficient, user-friendly web applications. Passionate about learning new technologies and contributing to real-world projects.
+            Computer Science and Engineering student with a strong foundation in Java, Data Structures, and Algorithms, and hands-on experience in the MERN stack and competitive programming. Building efficient, user-friendly web applications. Passionate about learning new technologies and contributing to real-world projects.
                      </p>
             <div className="flex gap-4">
               <motion.button 

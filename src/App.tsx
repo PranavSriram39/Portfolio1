@@ -91,7 +91,7 @@ function App() {
                 Explore my work <ChevronRight size={20} />
               </motion.button>
               <motion.a
-                href="https://drive.google.com/file/d/1x1qx-OuAdb87VrKD9FXBXAidqgv1NRzH/view?usp=sharing"
+                href="https://drive.google.com/file/d/1i7FMjrZbBNpGTbtoUlTB7nN8rgGGivsX/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}

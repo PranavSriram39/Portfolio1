@@ -4,6 +4,8 @@ export interface Project {
   image?: string;
   technologies: string[];
   points: string[];
+  githubUrl: string;
+  liveUrl?: string | null;
 }
 
 export interface Certification {

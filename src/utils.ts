@@ -1,4 +1,4 @@
-import { Response, Message } from './types';
+import { Response } from './types';
 import { responses } from './responses';
 
 export const generateResponse = (input: string): Response => {

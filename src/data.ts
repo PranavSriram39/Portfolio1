@@ -1,24 +1,6 @@
-import { i, link } from "framer-motion/client";
-import java from "../public/LOGOS/JAVA.png";
-import python from "../public/LOGOS/Python.jpeg";
-import c from "../public/LOGOS/C.png";
-import sql from "../public/LOGOS/Sql.png";
-import html from "../public/LOGOS/HTML.png";
-import css from "../public/LOGOS/css.png";
-import javascript from "../public/LOGOS/JAVAscript.png";
-import git from "../public/LOGOS/git.png";
-import github from "../public/LOGOS/github.png";
-import vscode from "../public/LOGOS/vs.jpeg";
-import postman from "../public/LOGOS/postman.png";
-import mongodb from "../public/LOGOS/mongodb.png";
-import mysql from "../public/LOGOS/mysql.png";
-import react from "../public/LOGOS/reactjs.png";
-import nextjs from "../public/LOGOS/nextjs.png";
-import express from "../public/LOGOS/expressjs.png";
-import nodejs from "../public/LOGOS/nodejs.jpeg";
-import firebase from "../public/LOGOS/firebase.png";
-import fastapi from "../public/LOGOS/fastapi.png";
-export const projects = [
+import type { Project } from './types';
+
+export const projects: Project[] = [
   {
     title: "Wellness-Fusion",
     description: "A front-end web application integrating AI-driven mental health support and personalized yoga recommendations",
@@ -30,7 +12,8 @@ export const projects = [
       "Integrated an interactive yoga module that suggests asanas based on age and fitness level",
       "Designed a responsive and user-friendly UI ensuring accessibility for users across different age groups"
     ],
-    link: "https://wellness-fusion.vercel.app/"
+    githubUrl: "https://github.com/PranavSriram39/Wellness-Fusion",
+    liveUrl: "https://wellness-fusion.vercel.app/"
   },
   {
     title: "Forest Wildfire Detection",
@@ -43,7 +26,7 @@ export const projects = [
       "Performed data preprocessing, normalization, augmentation, and spatial-temporal feature extraction to improve detection accuracy up to ~99%.",
       "Built real-time fire localization and annotation using OpenCV contour detection and bounding-box visualization for images and videos."      
     ],
-    link: "https://forest-wildfire-detection.vercel.app/"
+    githubUrl: "https://github.com/PranavSriram39/Wild-_ForestFire_Detection/"
   },
   {
     title: "StudySphere",
@@ -56,7 +39,8 @@ export const projects = [
       "Created organization-based channels, including general channels for everyone and private groups for focused or anonymous study",
       "Developed assessments, leaderboards, and progress charts so students can track their learning and stay motivated"
     ],
-    link:"https://studysphere39.vercel.app/"
+    githubUrl: "https://github.com/PranavSriram39/StudySphere",
+    liveUrl: "https://studysphere39.vercel.app/"
   },
    {
      title: "Neural-Route-Simulator",
@@ -68,7 +52,8 @@ export const projects = [
        "Implemented a custom Spike-Timing Dependent Plasticity (STDP) learning algorithm that dynamically reweighted service nodes based on real-time latency feedback and request performance.",
        "Designed a real-time analytics dashboard with live latency/throughput charts, P95 latency tracking, and animated request-flow visualizations for side-by-side routing performance analysis."
      ],
-     link:"https://neural-route-simulator.vercel.app/"
+     githubUrl: "https://github.com/PranavSriram39/Neural-Route-Simulator",
+     liveUrl: "https://neural-route-simulator.vercel.app/"
    },
 
    {
@@ -82,7 +67,7 @@ export const projects = [
       "Applies transfer learning (EfficientNet-B0) to classify skin type and acne severity with good accuracy.",
       "Built with React (frontend) and Flask (backend), providing smooth navigation from selfie capture to personalized recommendations."
     ],
-    link: "https://github.com/PranavSriram39/Skincare-Recommendation-System/"
+    githubUrl: "https://github.com/PranavSriram39/Skincare-Recommendation-System/"
   },
 
   {
@@ -96,7 +81,7 @@ export const projects = [
        "Integrated optimized font loading and performance enhancements using Next.js built-in optimization features.",
        "Structured the project with modular and maintainable components to support scalable feature development."
      ],
-     link:"https://github.com/PranavSriram39/BigOone"
+     githubUrl: "https://github.com/PranavSriram39/BigOone"
    },
     {
      title: "HealthConnect",
@@ -108,7 +93,8 @@ export const projects = [
        "Designed a symptom checker that analyzes user inputs to recommend possible medical conditions, specialist consultations, and next-step actions using a rule-based decision engine.",
        "Implemented secure user authentication, doctor dashboards, appointment management, responsive Reactinterfaces, and location-based emergency services to help users quickly locate nearby hospitals, bloodbanks, and pharmacies, delivering an intuitive and accessible healthcare experience for both patients and doctors.",
       ],
-     link:"https://github.com/PranavSriram39/HealthConnect"
+     githubUrl: "https://github.com/PranavSriram39/HealthConnect",
+     liveUrl: "https://healthconnect360.vercel.app/"
    },
     {
      title: "DiagnoAI",
@@ -121,7 +107,7 @@ export const projects = [
        "Implemented an agentic AI workflow using LangGraph and LangChain for symptom collection, knowledge retrieval, diagnostic reasoning, and confidence-based response generation.",
        "Developed a scalable Streamlit + FastAPI application integrating Knowledge Graphs, RAG, and LLMs to deliver real-time explainable differential diagnosis through an intuitive user interface."
       ],
-     link:"https://github.com/PranavSriram39/Differential-Diagnosis"
+     githubUrl: "https://github.com/PranavSriram39/Differential-Diagnosis"
    }
 ];
 
@@ -130,61 +116,61 @@ export const skillCategories = {
     {
       
       data:"Java",
-      image:java,
+      image:"/LOGOS/JAVA.png",
       link:"https://www.oracle.com/java/"
     },
     {
       data:"Python",
-      image:python,
+      image:"/LOGOS/Python.jpeg",
       link:"https://www.python.org/"
     },
     {
       data:"C",
-      image:c,
+      image:"/LOGOS/C.png",
       link:"https://en.cppreference.com/w/c"
     },
     {
       data:"SQL",
-      image:sql,
+      image:"/LOGOS/Sql.png",
       link:"https://www.mysql.com/"
     }
   ],
   technologies: [
     {
       data: "HTML",
-      image:html,
+      image:"/LOGOS/HTML.png",
       link:"https://developer.mozilla.org/en-US/docs/Web/HTML"
     },
     {
       data: "CSS",
-      image:css,
+      image:"/LOGOS/css.png",
       link:"https://developer.mozilla.org/en-US/docs/Web/CSS"
     },
     {
       data: "JavaScript",
-      image:javascript,
+      image:"/LOGOS/JAVAscript.png",
       link:"https://developer.mozilla.org/en-US/docs/Web/JavaScript"
     }
   ],
   tools: [
     {
       data: "Git",
-      image:git,
+      image:"/LOGOS/git.png",
       link:"https://git-scm.com/"
     },
     {
       data: "GitHub",
-      image:github,
+      image:"/LOGOS/github.png",
       link:"#"
     },
     {
       data: "VS Code",
-      image:vscode,
+      image:"/LOGOS/vs.jpeg",
       link:"https://code.visualstudio.com/"
     },
     {
       data: "Postman",
-      image:postman,
+      image:"/LOGOS/postman.png",
       link:"https://www.postman.com/"
     }
     
@@ -192,46 +178,89 @@ export const skillCategories = {
   DataBases: [
     {
       data: "MongoDB",
-      image:mongodb,
+      image:"/LOGOS/mongodb.png",
       link:"https://www.mongodb.com/"
     },
     {
       data:"MySQL" ,
-      image:mysql,
+      image:"/LOGOS/mysql.png",
       link:"https://www.mysql.com/"
     },
     {
       data:"Firebase",
-      image:firebase,
+      image:"/LOGOS/firebase.png",
       link:"https://firebase.google.com/"
     }
   ],
   Frameworks: [
     {
       data: "React.js",
-      image:react,
+      image:"/LOGOS/reactjs.png",
       link:"https://react.dev/"
     },
     {
       data: "Next.js",
-      image:nextjs,
+      image:"/LOGOS/nextjs.png",
       link:"https://nextjs.org/" 
      },
      {
       data: "Express.js",
-      image:express,
+      image:"/LOGOS/expressjs.png",
       link:"https://expressjs.com/"
      },
      {
       data:"Node.js",
-      image:nodejs,
+      image:"/LOGOS/nodejs.jpeg",
       link:"https://nodejs.org/en/"
      },
      {
       data: "FastAPI",
-      image:fastapi,
+      image:"/LOGOS/fastapi.png",
       link:"https://fastapi.tiangolo.com/"
      }
+  ],
+  SoftwareEngineering: [
+    "Data Structures and Algorithms",
+    "Object-Oriented Programming",
+    "Problem Solving",
+    "Software Development",
+    "Competitive Programming"
+  ],
+  BackendandAPIs: [
+    "REST APIs",
+    "Express.js",
+    "Node.js",
+    "FastAPI",
+    "Firebase"
+  ],
+  AIML: [
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "NLP",
+    "TensorFlow",
+    "LangChain",
+    "RAG"
+  ],
+  CoreCS: [
+    "DBMS",
+    "Operating Systems",
+    "Computer Networks",
+    "Algorithms",
+    "Data Structures"
+  ],
+  WebDevelopment: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Next.js"
+  ],
+  Tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman"
   ]
 };
 
@@ -239,59 +268,98 @@ export const certifications = [
   {
     title: "Programming Essentials in Python",
     issuer: "CISCO",
-    link: "https://drive.google.com/file/d/1Pi4c8C5V7NsrQMIjPq59O1w9uV-ILuK2/view?usp=sharing"
+    link: "https://drive.google.com/file/d/1Pi4c8C5V7NsrQMIjPq59O1w9uV-ILuK2/view?usp=sharing",
+    logo: "/cisco-logo.png"
   },
   {
     title: "Programming  in JAVA",
     issuer: "INFOSYS",
-    link: "https://drive.google.com/file/d/13UwkrtyIRfaM5e7kAQAODIu1vhAJBKpD/view?usp=sharing"
+    link: "https://drive.google.com/file/d/13UwkrtyIRfaM5e7kAQAODIu1vhAJBKpD/view?usp=sharing",
+    logo: "/infosys-logo-png.png"
   },
   {
     title: "Basics of Networking",
     issuer: "CISCO",
-    link: "https://drive.google.com/file/d/1KmS59dHP5MiIKNxWTzar8RhFealF94z9/view?usp=sharing"
+    link: "https://drive.google.com/file/d/1KmS59dHP5MiIKNxWTzar8RhFealF94z9/view?usp=sharing",
+    logo: "/cisco-logo.png" 
   },
   {
     title: "Python for Data Science",
     issuer: "IBM",
-    link: "https://drive.google.com/file/d/1ebn6NNp4DhrMgY-vDx5NRai2TNuV1o-X/view?usp=sharing"
+    link: "https://drive.google.com/file/d/1ebn6NNp4DhrMgY-vDx5NRai2TNuV1o-X/view?usp=sharing",
+    logo: "/ibm-logo.png"
   },
   {
     title: "Software Engineering Job Simulation",
     issuer: "J.P. Morgan Chase & Co",
-    link: "https://drive.google.com/file/d/1GPzMi_bY_TozbKsYm773afIkyTWPdePJ/view?usp=sharing"
+    link: "https://drive.google.com/file/d/1GPzMi_bY_TozbKsYm773afIkyTWPdePJ/view?usp=sharing",
+    logo: "/jpmc-logo.png"
   },
   {
     title: "Cybersecurity Essentials",
     issuer: "CISCO",
-    link: "https://drive.google.com/file/d/1qMU0bst_-MrlvhqBRsFmQif6YgqT3I9k/view?usp=drive_link"
+    link: "https://drive.google.com/file/d/1qMU0bst_-MrlvhqBRsFmQif6YgqT3I9k/view?usp=drive_link",
+    logo: "/cisco-logo.png"
   },
   {
     title: "CCNA Introduction to Networks",
     issuer: "CISCO",
-    link: "https://drive.google.com/file/d/1D9Yvfq-L-9xws9mWJ0_2-gtzGWinHqn5/view?usp=drive_link"
+    link: "https://drive.google.com/file/d/1D9Yvfq-L-9xws9mWJ0_2-gtzGWinHqn5/view?usp=drive_link",
+    logo: "/cisco-logo.png"
   },
   {
     title: "CCNA Switching, Routing and Wireless Essentials",
     issuer: "CISCO",
-    link: "https://drive.google.com/file/d/1sXmHvJ0eMxui8F1jWqCMfZCCkJpdE7eJ/view?usp=drive_link"
+    link: "https://drive.google.com/file/d/1sXmHvJ0eMxui8F1jWqCMfZCCkJpdE7eJ/view?usp=drive_link",
+    logo: "/cisco-logo.png"
   },
   {
     title: "CCNA Enterprise Networking, Security and Automation",
     issuer: "CISCO",
-    link: "https://drive.google.com/file/d/1kPlfMCRQYEAHN1Y80hx9eGKuABP6H5hH/view?usp=drive_link"
+    link: "https://drive.google.com/file/d/1kPlfMCRQYEAHN1Y80hx9eGKuABP6H5hH/view?usp=drive_link",
+    logo: "/cisco-logo.png"
   },
   {
     title: "AI Skills",
     issuer: "MICROSOFT & EY",
-    link: "https://drive.google.com/file/d/18XOU1m-rgeuMwAxTLi4YrntXjI8u0VEP/view?usp=sharing"
+    link: "https://drive.google.com/file/d/18XOU1m-rgeuMwAxTLi4YrntXjI8u0VEP/view?usp=sharing",
+    logo: "/microsoft-com-logo.png"
   },
   {
     title: "Micro-Certification",
     issuer: "SERVICENOW",
-    link: "https://drive.google.com/file/d/1z29T53hLPeB5D5fceJoE8xJTUBwvDihd/view?usp=sharing"
+    link: "https://drive.google.com/file/d/1z29T53hLPeB5D5fceJoE8xJTUBwvDihd/view?usp=sharing",
+    logo: "/servicenow-com-logo.png"
   }  
 ];
+
+export const experience = [];
+
+export const education = [
+  {
+    degree: "B.Tech in Computer Science and Engineering",
+    institution: "CMR Institute of Technology",
+    period: "September,2023 – June,2027",
+    grade: "CGPA: 7.70",
+    logo: "/cmrit-logo.png"
+  },
+  {
+    degree: "Intermediate",
+    institution: "SR Junior College",
+    period: "July,2020 - June,2022",
+    grade: "Percentage: 85.10%",
+    logo: "/sr-college-logo.png"
+  }
+  // {
+  //   degree: "SSC",
+  //   institution: "Holy Mary's High School",
+  //   period: "June,2019 – June,2020",
+  //   grade: "CGPA: 9.80",
+  //   logo: "/HMHS-logo.png"
+  // }
+];
+
+export const publications = [];
 
 // export const experience = [
 //    {

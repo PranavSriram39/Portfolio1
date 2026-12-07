@@ -32,7 +32,7 @@ export const projects: Project[] = [
     title: "StudySphere",
     description: "StudySphere is a full-stack virtual group study platform designed for students, by students, enabling seamless collaboration between institutions, teachers, and learners through interactive learning, assessments, and discussion channels, including private and anonymous study groups.",
     image: "/StudySphere.jpg",
-    technologies: ["Next.js","Socket","Node.js","Mongo.DB",],
+    technologies: ["React.js","Socket","Node.js","Mongo.DB",],
     points: [
       "Designed and developed a full-stack virtual group study platform enabling real-time collaboration between students and teachers with organization-based access, dynamic channel creation (Discord-like), and role-based interactions",
       "Added real-time chat using WebSockets, allowing users to send messages and share files like PDFs, images, and documents using Cloudinary",
